@@ -1,0 +1,19 @@
+
+<CategoryBuildingBlock
+	xmlns:cws="http://schemas.cordys.com/cws/1.0"
+	type="com.cordys.entity.buildingblocks.category.CategoryBuildingBlock"
+	typeVersion="B6CBCE49-F85B-45A0-B1F3-CC4DE24FDDD0"
+	RuntimeDocumentID="00505601-EFC2-A1F0-BF4A-4D51516F3714">
+	<DocumentID>00505601-EFC2-A1F0-BF4A-4D51516EF714</DocumentID>
+	<Name>Categories</Name>
+	<Description>Categories</Description>
+	<CreatedBy>sysadmin</CreatedBy>
+	<CreationDate>2026-01-29T15:43:39.867</CreationDate>
+	<Notes/>
+	<Categories/>
+	<Entity>
+		<uri
+			id="00505601-EFC2-A1F0-BF43-D2E707A9F714"
+		/>
+	</Entity>
+</CategoryBuildingBlock>

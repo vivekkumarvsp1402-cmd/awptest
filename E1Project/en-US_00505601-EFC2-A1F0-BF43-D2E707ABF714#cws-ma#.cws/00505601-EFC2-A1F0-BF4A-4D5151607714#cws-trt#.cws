@@ -1,0 +1,23 @@
+
+<TranslatedText
+	xmlns:cws="http://schemas.cordys.com/cws/1.0"
+	type="com.cordys.translation.TranslatedText"
+	RuntimeDocumentID="00505601-EFC2-A1F0-BF4A-4D515160B714">
+	<DocumentID>00505601-EFC2-A1F0-BF4A-4D5151607714</DocumentID>
+	<Name>00505601-EFC2-A1F0-BF4A-4D5151607714</Name>
+	<Description>Is temporary copy</Description>
+	<CreatedBy>sysadmin</CreatedBy>
+	<CreationDate>2026-01-29T15:43:39.874</CreationDate>
+	<Notes/>
+	<Text>Is temporary copy</Text>
+	<Language>
+		<uri
+			id="00505601-EFC2-A1F0-BF43-D2E707AC7714"
+		/>
+	</Language>
+	<TextIdentifier>
+		<uri
+			id="00505601-EFC2-A1F0-BF4A-4D51515FF714"
+		/>
+	</TextIdentifier>
+</TranslatedText>

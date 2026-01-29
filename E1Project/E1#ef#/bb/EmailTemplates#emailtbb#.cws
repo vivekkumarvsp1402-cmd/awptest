@@ -1,0 +1,19 @@
+
+<EmailTemplateBuildingBlock
+	xmlns:cws="http://schemas.cordys.com/cws/1.0"
+	type="com.cordys.entity.buildingblocks.emailtemplate.EmailTemplateBuildingBlock"
+	typeVersion="37B215D1-B4AB-40A1-B3E3-3DE39BF492DA"
+	RuntimeDocumentID="00505601-EFC2-A1F0-BF4A-4D51516EB714">
+	<DocumentID>00505601-EFC2-A1F0-BF4A-4D51516E7714</DocumentID>
+	<Name>EmailTemplates</Name>
+	<Description>EmailTemplates</Description>
+	<CreatedBy>sysadmin</CreatedBy>
+	<CreationDate>2026-01-29T15:43:39.871</CreationDate>
+	<Notes/>
+	<EmailTemplates/>
+	<Entity>
+		<uri
+			id="00505601-EFC2-A1F0-BF43-D2E707A9F714"
+		/>
+	</Entity>
+</EmailTemplateBuildingBlock>

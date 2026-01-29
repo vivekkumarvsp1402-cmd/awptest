@@ -1,0 +1,24 @@
+
+<TextIdentifier
+	xmlns:cws="http://schemas.cordys.com/cws/1.0"
+	type="com.cordys.translation.TextIdentifier"
+	typeVersion="55890f21-u239-76j6-988a-92j7opq6ws09"
+	RuntimeDocumentID="00505601-EFC2-A1F0-BF4A-4D51515BF714">
+	<DocumentID>00505601-EFC2-A1F0-BF4A-4D51515BB714</DocumentID>
+	<Name>00505601-EFC2-A1F0-BF4A-4D51515BB714</Name>
+	<Description>P1</Description>
+	<CreatedBy>sysadmin</CreatedBy>
+	<CreationDate>2026-01-29T15:43:39.87</CreationDate>
+	<Notes/>
+	<DefaultText>P1</DefaultText>
+	<TranslationInformation>
+		<uri
+			id="00505601-EFC2-A1F0-BF43-D2E707AD7714"
+		/>
+	</TranslationInformation>
+	<Translations>
+		<uri
+			id="00505601-EFC2-A1F0-BF4A-4D51515C3714"
+		/>
+	</Translations>
+</TextIdentifier>
